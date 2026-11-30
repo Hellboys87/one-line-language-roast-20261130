@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "C++ templates: one typo and the compiler prints an error longer than the program you were writing.";
+  "C++ templates: one typo and the compiler prints an error novel longer than your program.";
 
 if (LINE.length < 1 || LINE.length > 160) {
   throw new Error(`entry must be 1-160 chars, got ${LINE.length}`);
